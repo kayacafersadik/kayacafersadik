@@ -2,34 +2,22 @@
 
 ### Hi, I'm Cafer 👋
 
-**Salesforce Developer & Solution Engineer** in Türkiye. Computer engineer (Gazi University) with 8 years in software, 5 of them on Salesforce. I take work from business requirement to release, with a coffee next to the keyboard ☕
+Salesforce Developer & Solution Engineer: Apex, LWC, integrations and AI agents. The full story is on my [portfolio](https://kayacafersadik.github.io/) · [LinkedIn](https://www.linkedin.com/in/kayacafersadik)
 
-[Portfolio](https://kayacafersadik.github.io/) · [LinkedIn](https://www.linkedin.com/in/kayacafersadik)
+### ☕ Currently brewing
 
-### What I do
+<p align="center"><img src="coffee.gif" width="480" alt="An espresso machine pouring coffee into a glass cup"></p>
 
-| Area | Tools and work |
-|---|---|
-| 🧩 **Build** | Apex services, Lightning Web Components, Flow, Custom Metadata |
-| 🔌 **Integrate** | REST APIs, OAuth, e-signature workflows |
-| ✅ **Ship** | Design, testing, release QA |
-| 🤖 **AI** | AI coding agents (Claude Code) across design, coding, review and testing |
+An Agentforce agent that investigates integration failures, and these sample projects:
 
-### Sample projects
+- [Quote to Approval](https://github.com/kayacafersadik/salesforce-quote-to-approval): platform events, ERP callout, LWC
+- [Integration Chaos Lab](https://github.com/kayacafersadik/integration-chaos-lab): providers that fail on purpose, with MCP
+- [Loyalty Engagement Lab](https://github.com/kayacafersadik/loyalty-engagement-lab): points ledger with MCP tools
+- [Object Field Selector](https://github.com/kayacafersadik/salesforce-object-field-selector): LWC field picker
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [Quote to Approval](https://github.com/kayacafersadik/salesforce-quote-to-approval) | Discount approval, platform event, ERP callout with retries and error logging | Apex, LWC |
-| [Integration Chaos Lab](https://github.com/kayacafersadik/integration-chaos-lab) | Providers that fail on purpose, for an AI agent to investigate | TypeScript, MCP |
-| [Loyalty Engagement Lab](https://github.com/kayacafersadik/loyalty-engagement-lab) | Points ledger, tiers, consent-aware journeys (not Salesforce code) | TypeScript, MCP |
-| [Object Field Selector](https://github.com/kayacafersadik/salesforce-object-field-selector) | Picking fields across reference levels ([demo](https://github.com/kayacafersadik/salesforce-object-field-selector#-screenshots)) | LWC, Apex |
+### 🕹️ Coffee break?
 
-The projects use made-up data.
-
-### Now
-
-- 🔨 Building an Agentforce agent that investigates integration failures
-- 🌱 Studying MCP, AI agent patterns and solution architecture
-- 🗺️ Next: an LWC component library, a Salesforce learning guide in Turkish, a public QA dashboard
-
-`Agentforce` `AI agents` `Apex` `LWC` `SOQL` `Flow` `REST API` `OAuth` `JavaScript` `Git`
+<p align="center">
+  <a href="https://kayacafersadik.github.io/arcade/"><img src="coffee-box.jpg" width="300" alt="Coffee Box arcade machine, press to play"></a>
+  <br><sub>Press play. Tobu Tobu Girl by Tangram Games (CC BY 4.0)</sub>
+</p>
