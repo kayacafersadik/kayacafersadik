@@ -42,7 +42,12 @@ A good espresso starts my day, and I have a soft spot for old arcade cabinets. G
 
 <table align="center">
   <tr>
-    <td align="center" valign="bottom"><img src="coffee.gif" width="250" alt="An espresso machine pouring coffee into a glass cup"></td>
+    <td align="center" valign="bottom">
+      <h3>Let's have a coffee</h3>
+      <p>Ask me about Apex, integrations<br>or AI agents.</p>
+      <p><a href="https://www.linkedin.com/in/kayacafersadik"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+      <a href="https://kayacafersadik.github.io/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" alt="Portfolio"></a></p>
+      <br><img src="coffee.gif" width="250" alt="An espresso machine pouring coffee into a glass cup"></td>
     <td align="center" valign="bottom"><a href="https://kayacafersadik.github.io/arcade/"><img src="coffee-box.jpg" width="320" alt="Coffee Box arcade machine, press to play"></a></td>
   </tr>
   <tr>
