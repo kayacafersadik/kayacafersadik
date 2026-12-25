@@ -2,39 +2,34 @@
 
 ### Hi, I'm Cafer 👋
 
-Salesforce Developer & Solution Engineer in Türkiye. 8 years in software, 5 of them on Salesforce. I take work from business requirement to release, with AI coding agents along the way and a coffee next to the keyboard ☕
+**Salesforce Developer & Solution Engineer** in Türkiye. Computer engineer (Gazi University) with 8 years in software, 5 of them on Salesforce. I take work from business requirement to release, with a coffee next to the keyboard ☕
 
 [Portfolio](https://kayacafersadik.github.io/) · [LinkedIn](https://www.linkedin.com/in/kayacafersadik)
 
----
+### What I do
 
-### Selected work
+| Area | Tools and work |
+|---|---|
+| 🧩 **Build** | Apex services, Lightning Web Components, Flow, Custom Metadata |
+| 🔌 **Integrate** | REST APIs, OAuth, e-signature workflows |
+| ✅ **Ship** | Design, testing, release QA |
+| 🤖 **AI** | AI coding agents (Claude Code) across design, coding, review and testing |
 
-#### [Object Field Selector](https://github.com/kayacafersadik/salesforce-object-field-selector)
-A Lightning Web Component that picks objects and fields across reference levels, such as `Account.Owner.Name`.
+### Sample projects
 
-<img src="https://raw.githubusercontent.com/kayacafersadik/salesforce-object-field-selector/HEAD/docs/demo.gif" width="640" alt="Picking a field through Account and Owner and inserting the field path">
+| Project | What it shows | Stack |
+|---|---|---|
+| [Quote to Approval](https://github.com/kayacafersadik/salesforce-quote-to-approval) | Discount approval, platform event, ERP callout with retries and error logging | Apex, LWC |
+| [Integration Chaos Lab](https://github.com/kayacafersadik/integration-chaos-lab) | Providers that fail on purpose, for an AI agent to investigate | TypeScript, MCP |
+| [Loyalty Engagement Lab](https://github.com/kayacafersadik/loyalty-engagement-lab) | Points ledger, tiers, consent-aware journeys (not Salesforce code) | TypeScript, MCP |
+| [Object Field Selector](https://github.com/kayacafersadik/salesforce-object-field-selector) | Picking fields across reference levels ([demo](https://github.com/kayacafersadik/salesforce-object-field-selector#-screenshots)) | LWC, Apex |
 
-`LWC` `Apex`
+The projects use made-up data.
 
-#### [Quote to Approval](https://github.com/kayacafersadik/salesforce-quote-to-approval)
-A discounted quote is approved in Salesforce, then sent to an ERP through a platform event, with retries and error logging. Sample project, made-up data.
+### Now
 
-`Apex` `LWC` `Platform Events`
+- 🔨 Building an Agentforce agent that investigates integration failures
+- 🌱 Studying MCP, AI agent patterns and solution architecture
+- 🗺️ Next: an LWC component library, a Salesforce learning guide in Turkish, a public QA dashboard
 
-#### [Integration Chaos Lab](https://github.com/kayacafersadik/integration-chaos-lab)
-Mock payment and e-signature providers that fail on purpose (timeouts, duplicates, lost webhooks), with an MCP server so an AI agent can investigate. Fictional data.
-
-`TypeScript` `MCP`
-
-#### [Loyalty Engagement Lab](https://github.com/kayacafersadik/loyalty-engagement-lab)
-A points ledger with tiers, consent-aware journey messages and read-only MCP tools. Platform independent, not Salesforce code. Fictional data.
-
-`TypeScript` `MCP`
-
----
-
-### Toolbox
 `Agentforce` `AI agents` `Apex` `LWC` `SOQL` `Flow` `REST API` `OAuth` `JavaScript` `Git`
-
-**Now building:** an Agentforce agent that investigates integration failures.
