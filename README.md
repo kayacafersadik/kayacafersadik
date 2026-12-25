@@ -40,8 +40,14 @@ The projects use made-up data.
 
 A good espresso starts my day, and I have a soft spot for old arcade cabinets. Grab a coffee and press play.
 
-<p align="center">
-  <img src="coffee.gif" width="420" alt="An espresso machine pouring coffee into a glass cup">
-  <a href="https://kayacafersadik.github.io/arcade/"><img src="coffee-box.jpg" width="220" alt="Coffee Box arcade machine, press to play"></a>
-  <br><sub>Tobu Tobu Girl by Tangram Games (CC BY 4.0)</sub>
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="coffee.gif" width="420" alt="An espresso machine pouring coffee into a glass cup"></td>
+    <td align="center"><a href="https://kayacafersadik.github.io/arcade/"><img src="coffee-box.jpg" width="170" alt="Coffee Box arcade machine, press to play"></a></td>
+  </tr>
+  <tr>
+    <td align="center">☕ Fuel</td>
+    <td align="center">🕹️ <a href="https://kayacafersadik.github.io/arcade/">Press play</a></td>
+  </tr>
+</table>
+<p align="center"><sub>Tobu Tobu Girl by Tangram Games (CC BY 4.0)</sub></p>
