@@ -42,8 +42,8 @@ A good espresso starts my day, and I have a soft spot for old arcade cabinets. G
 
 <table align="center">
   <tr>
-    <td align="center"><img src="coffee.gif" width="420" alt="An espresso machine pouring coffee into a glass cup"></td>
-    <td align="center"><a href="https://kayacafersadik.github.io/arcade/"><img src="coffee-box.jpg" width="170" alt="Coffee Box arcade machine, press to play"></a></td>
+    <td align="center" valign="bottom"><img src="coffee.gif" width="250" alt="An espresso machine pouring coffee into a glass cup"></td>
+    <td align="center" valign="bottom"><a href="https://kayacafersadik.github.io/arcade/"><img src="coffee-box.jpg" width="320" alt="Coffee Box arcade machine, press to play"></a></td>
   </tr>
   <tr>
     <td align="center">☕ Fuel</td>
