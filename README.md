@@ -1,3 +1,5 @@
+![Cafer Sadık Kaya, Salesforce Developer & Solution Engineer: a delivery pipeline with AI agents and human approval gates](banner.jpg)
+
 ### Hi, I'm Cafer 👋
 
 **Salesforce Developer & Solution Engineer** working with Apex, Lightning Web Components, API integrations, e-signature workflows and quality engineering. Computer engineer (Gazi University) with 8 years in software, 5 of them on Salesforce. Based in Türkiye.
