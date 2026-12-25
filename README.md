@@ -32,7 +32,7 @@ The projects use made-up data.
 - 🌱 Studying MCP, AI agent patterns and solution architecture
 - 🗺️ Next: an LWC component library, a Salesforce learning guide in Turkish, a public QA dashboard
 
-`Agentforce` `AI agents` `Apex` `LWC` `SOQL` `Flow` `REST API` `OAuth` `JavaScript` `Git`
+![Agentforce](https://img.shields.io/badge/Agentforce-00A1E0?style=for-the-badge) ![AI agents](https://img.shields.io/badge/AI%20agents-7C3AED?style=for-the-badge) ![Apex](https://img.shields.io/badge/Apex-1798C1?style=for-the-badge) ![LWC](https://img.shields.io/badge/LWC-0176D3?style=for-the-badge) ![SOQL](https://img.shields.io/badge/SOQL-032D60?style=for-the-badge) ![Flow](https://img.shields.io/badge/Flow-E8710A?style=for-the-badge) ![REST API](https://img.shields.io/badge/REST%20API-2E844A?style=for-the-badge) ![OAuth](https://img.shields.io/badge/OAuth-C23934?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
